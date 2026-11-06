@@ -6,6 +6,24 @@
       "sourceType": "github",
       "skillPath": "skills/find-skills/SKILL.md",
       "computedHash": "913b9d37d0d54047dd65222bb8c67b2bf04e3cb87dcad1729068d7a8b2c8c396"
+    },
+    "reference-media-analysis": {
+      "source": "calesthio/generative-media-skills",
+      "sourceType": "github",
+      "skillPath": "skills/production/governance-delivery/reference-media-analysis/SKILL.md",
+      "computedHash": "b31bd5870c0769fb80ede973ca34950af3981890bbc71a45623251a146f14658"
+    },
+    "video-motion-graphics": {
+      "source": "dylantarre/animation-principles",
+      "sourceType": "github",
+      "skillPath": "skills/01-by-domain/video-motion-graphics/SKILL.md",
+      "computedHash": "6b82db9dbef273739ac97bd34657fcd2d92420905dad40823e676671c0c85c01"
+    },
+    "watching-videos": {
+      "source": "oxbshw/watch-skill",
+      "sourceType": "github",
+      "skillPath": "skills/watching-videos/SKILL.md",
+      "computedHash": "3b6934b761bfb9e9e0f0d29796117c6ece7d2314bbd76d4ac1350e7ed0c137c8"
     }
   }
 }
